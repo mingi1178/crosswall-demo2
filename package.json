@@ -1,5 +1,5 @@
 {
-  "name": "crosswall2-demo",
+  "name": "crosswall-demo2",
   "private": true,
   "scripts": {
     "build": "node tools/build.mjs",
